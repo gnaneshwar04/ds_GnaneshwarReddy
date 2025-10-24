@@ -6,13 +6,13 @@ This repository contains the analysis for the Web3 Trading Team assignment: *Exp
 
 The submission strictly follows the required directory format:
 
-ds_GnaneshwarReddy/
-├── notebook_1.ipynb # Main analysis and data processing (Google Colab Link below)
-├── csv_files/
-│   └── daily_merged_data.csv # Final, aggregated, and merged dataset
-├── outputs/
-│   └── *.png # Visual results of EDA, charts, etc.
-└── ds_report.pdf # Final summarized insights and strategic explanations
+* ds_GnaneshwarReddy/
+    * notebook_1.ipynb
+    * csv_files/
+        * daily_merged_data.csv
+    * outputs/
+        * *.png
+    * ds_report.pdf
 
 ## Setup and Execution
 
